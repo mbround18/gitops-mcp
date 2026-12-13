@@ -13,4 +13,4 @@ serde = { workspace = true }
 libc = "0.2"
 thiserror = { workspace = true }
 tracing = { workspace = true }
-workspaceops = { git = "https://github.com/mbround18/workspaceops-mcp.git", rev = "482c4082b59821bd46ea2d5feb1e38dcf902c720" }
+workspaceops = { git = "https://github.com/mbround18/workspaceops-mcp.git", rev = "094002b58ba288e267e72ef1be4ea444c37722ea" }
