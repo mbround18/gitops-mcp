@@ -1171,7 +1171,7 @@ dependencies = [
 [[package]]
 name = "workspaceops"
 version = "0.1.0"
-source = "git+https://github.com/mbround18/workspaceops-mcp.git?rev=482c4082b59821bd46ea2d5feb1e38dcf902c720#482c4082b59821bd46ea2d5feb1e38dcf902c720"
+source = "git+https://github.com/mbround18/workspaceops-mcp.git?rev=094002b58ba288e267e72ef1be4ea444c37722ea#094002b58ba288e267e72ef1be4ea444c37722ea"
 dependencies = [
  "anyhow",
  "clap",
